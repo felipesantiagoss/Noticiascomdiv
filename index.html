@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+    }
+
+    #pagina {
+      width: 100%;
+      max-width: 1280px;
+      margin: 8px auto;
+    }
+
+    #noticia-principal {
+      width: 100%;
+      border-radius: 0 0 18px 18px;
+      overflow: hidden;
+      background-color: #fff;
+    }
+
+    .imagem-principal {
+      position: relative;
+      width: 100%;
+      height: 430px;
+
+      background-image: url('IMG 1.png');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0.15));
+      display: flex;
+      align-items: flex-end;
+      padding: 28px 24px;
+    }
+
+    .titulo-principal {
+      color: white;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.1;
+      max-width: 900px;
+    }
+
+    .faixa-vermelha {
+      background-color: #c90c0c;
+      display: flex;
+      gap: 26px;
+      padding: 16px 18px;
+      flex-wrap: wrap;
+    }
+
+    .mini-manchete {
+      color: white;
+      font-size: 18px;
+      line-height: 1.45;
+      font-weight: 700;
+      flex: 1;
+      min-width: 250px;
+      position: relative;
+      padding-left: 14px;
+    }
+
+    .mini-manchete::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #ffb0b0;
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    #linha-divisoria {
+      height: 1px;
+      background-color: #d8d8d8;
+      margin: 24px 0;
+    }
+
+    #cards {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 280px;
+      max-width: 32%;
+    }
+
+    .imagem-card {
+      width: 100%;
+      height: 145px;
+      border-radius: 18px;
+      background-size: cover;
+      background-position: center;
+      margin-bottom: 12px;
+    }
+
+    #img-card-1 {
+    background-image: url('IMG 2.jpeg');
+    }
+
+    #img-card-2 {
+     background-image: url('IMG 3.png');
+    }
+
+    #img-card-3 {
+    background-image: url('IMG 4.jpeg');    }
+
+    .titulo-card {
+      color: #c90c0c;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .descricao-card {
+      color: #333;
+      font-size: 18px;
+      line-height: 1.45;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .descricao-card::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #c90c0c;
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    @media (max-width: 1000px) {
+      .card {
+        max-width: 100%;
+      }
+
+      .titulo-principal {
+        font-size: 28px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .imagem-principal {
+        height: 320px;
+      }
+
+      .titulo-principal {
+        font-size: 24px;
+      }
+
+      .mini-manchete {
+        font-size: 16px;
+      }
+
+      .titulo-card {
+        font-size: 22px;
+      }
+
+      .descricao-card {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="pagina">
+
+    <div id="noticia-principal">
+      <div class="imagem-principal">
+        <div class="overlay">
+          <div class="titulo-principal">
+            Trump afirma que 'tudo foi destruído' no Irã e promete 3ª onda de ataques
+          </div>
+        </div>
+      </div>
+
+      <div class="faixa-vermelha">
+        <div class="mini-manchete">
+          Israel ataca reunião que definiria o novo líder do Irã, diz jornal
+        </div>
+
+        <div class="mini-manchete">
+          Agência: estrondos são ouvidos em Dubai, Abu Dhabi e Doha; SIGA
+        </div>
+
+        <div class="mini-manchete">
+          General do Irã ameaça centros econômicos do Oriente Médio
+        </div>
+      </div>
+    </div>
+
+    <div id="linha-divisoria"></div>
+
+    <div id="cards">
+
+      <div class="card">
+        <div class="imagem-card" id="img-card-1"></div>
+        <div class="titulo-card">
+          Multidão no Irã vai a funeral de crianças; ONU pede apuração
+        </div>
+        <div class="descricao-card">
+          Escalada nuclear pode ser fatal, diz especialista
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="imagem-card" id="img-card-2"></div>
+        <div class="titulo-card">
+          Membro do Estado Islâmico ameaça dar falta para alunos 
+        </div>
+        <div class="descricao-card">
+          O que está por trás do conflito entre EUA e Irã?
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="imagem-card" id="img-card-3"></div>
+        <div class="titulo-card">
+          Valores da guerra: drones de US$ 20 mil x mísseis de US$ 4 mi
+        </div>
+        <div class="descricao-card">
+          Emirados criam corredor de segurança para voos
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
